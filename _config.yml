@@ -1,3 +1,29 @@
+# Site settings
+title: Ali Khan's Blog
+description: My personal blog and webpage
+author: Ali Khan
+email: your.email@example.com
+url: "https://alikhan47.github.io"
+baseurl: ""
+
+# Build settings
 theme: jekyll-theme-minimal
-title: Homepage
-description: coming soon
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Permalink style
+permalink: /blog/:year/:month/:day/:title/
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+
+# Include future posts (set to false to hide posts with future dates)
+future: false
+
+# Show excerpts on homepage
+show_excerpts: true
